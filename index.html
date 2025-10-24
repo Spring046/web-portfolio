@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>计科2301胡晗韵成品展示</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 标题容器 -->
+  <div class="title-container">
+    <h1 class="page-title">计科2301胡晗韵成品展示</h1>
+  </div>
+
+  <!-- 卡片容器 -->
+  <div class="card-container">
+    <div class="card" onclick="openApp('./quiz/index.html')">
+      <img src="./quiz/screenshot.png" alt="Quiz截图">
+      <p class="app-name">Quiz</p>
+    </div>
+
+    <div class="card" onclick="openApp('./password/index.html')">
+      <img src="./password/screenshot.png" alt="Password截图">
+      <p class="app-name">Password</p>
+    </div>
+
+    <div class="card" onclick="openApp('./recipe/index.html')">
+      <img src="./recipe/screenshot.png" alt="Recipe截图">
+      <p class="app-name">Recipe</p>
+    </div>
+
+    <div class="card" onclick="openApp('./todo/index.html')">
+      <img src="./todo/screenshot.png" alt="Todo截图">
+      <p class="app-name">Todo</p>
+    </div>
+
+    <div class="card" onclick="openApp('./register/index.html')">
+      <img src="./register/screenshot.png" alt="Register Table截图">
+      <p class="app-name">Register Table</p>
+    </div>
+  </div>
+
+<script>
+function openApp(url) {
+  window.location.href = url;
+}
+</script>
+</body>
+</html>
